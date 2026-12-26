@@ -1,2 +1,4 @@
-# tank-battle-1985
-Original single-player tank battle game inspired by classic 8-bit tank games. Play in browser, mobile friendly.
+# Танковый бой
+Оригинальная браузерная игра в стиле классики Dendy, 1 игрок, мобильная версия (экранный D-pad + кнопка ОГОНЬ).
+Откройте index.html в браузере. Управление: стрелки/WASD, Space — огонь, R — заново.
+Защищайте базу, уничтожайте вражеские танки, пройдите 5 уровней.
